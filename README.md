@@ -1,16 +1,24 @@
-## Hi there 👋
+# Morning, I'm CleverPrism42
 
-<!--
-**CleverPrism42/CleverPrism42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer. Programmer by day, tinkerer by night.
 
-Here are some ideas to get you started:
+> Programmer — Go & Docker — learning Croatian & Portuguese — reading
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- 📍 Around Dhaka Bangladesh
+- 📚 Learning Julia and Python
+
+### Daily drivers
+
+- `Haskell`
+- `C#`
+- `Python & PyTorch`
+- `C`
+- `Python & Flask`
+- `Python, Go & Rust`
+
+### Curious about
+
+- clean code
+- developer tooling
